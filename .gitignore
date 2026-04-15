@@ -1,9 +1,14 @@
 # Python
+venv/
 .venv/
 __pycache__/
 *.pyc
 *.pyo
 *.egg-info/
+
+# AxelrodAlpha — backtest output logs
+backtests/*.log
+backtests/*.json
 
 # Freqtrade runtime
 user_data/data/

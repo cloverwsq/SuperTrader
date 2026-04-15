@@ -1,0 +1,12 @@
+[submodule "references/nabayansaha-backtester"]
+	path = references/nabayansaha-backtester
+	url = https://github.com/nabayansaha/imc-prosperity-4-backtester
+[submodule "references/kevin-fu1-backtester"]
+	path = references/kevin-fu1-backtester
+	url = https://github.com/kevin-fu1/imc-prosperity-4-backtester
+[submodule "references/xeeshan85-backtester"]
+	path = references/xeeshan85-backtester
+	url = https://github.com/Xeeshan85/imc-prosperity-4-backtester
+[submodule "references/rust-backtester"]
+	path = references/rust-backtester
+	url = https://github.com/chrispyroberts/imc-prosperity-4
